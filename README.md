@@ -78,7 +78,7 @@ An end-to-end interview preparation platform offering practice questions, mock i
 - Analytics-driven dashboards with personalized score insights.
 - Skill gap analysis and continuous progress tracking.
 
-🔗 **Repository:** [Add project repository URL](#)
+🔗 **Repository:** [https://github.com/aayushi2212/smart_interview_preparation_platform.git](#)
 
 ### 2. MindCare AI
 
@@ -89,7 +89,7 @@ A full-stack mental wellness platform with JWT authentication, context-aware AI 
 - NLP pipeline using DistilBERT for emotion classification.
 - Mood journal and analytics dashboard for tracking emotional trends.
 
-🔗 **Repository:** [Add project repository URL](#)
+🔗 **Repository:** [https://github.com/aayushi2212/MindCare_Ai.git](#)
 
 ## 🤝 Let's Connect
 
