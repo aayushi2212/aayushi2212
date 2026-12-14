@@ -139,16 +139,19 @@ A cross-platform puzzle game built with clean layered architecture that challeng
 - Deploy across web and mobile with responsive Material 3 UI, GoRouter, and Firebase Analytics.
 
 **Tech Stack:** Flutter, Dart, BLoC/Cubit, Hive, GoRouter, Material 3, Firebase Analytics, Firebase Hosting.
+
 🔗 **Repository:** [https://github.com/aayushi2212/layered.git](#)
 
 ### 4. MindCare AI
 
 **React · Node.js · Express · Python · FastAPI · MongoDB · DistilBERT**
 
-A full-stack mental wellness platform with JWT authentication, context-aware AI chat, and a safety engine for real-time crisis detection.
+A full-stack mental wellness platform featuring JWT authentication, context-aware AI chat, and a safety engine for crisis detection.
 
 - NLP pipeline using DistilBERT for emotion classification.
 - Mood journal and analytics dashboard for tracking emotional trends.
+- AI-powered conversational experience with safety-focused responses.
+
 
 🔗 **Repository:** [https://github.com/aayushi2212/MindCare_Ai.git](#)
 
